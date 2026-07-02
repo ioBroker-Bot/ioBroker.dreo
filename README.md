@@ -184,6 +184,8 @@ Dreo does not provide a public official API. This adapter uses behavior discover
 
 - Initial native TypeScript adapter for Dreo Cloud devices.
 
+[Older changelogs can be found there](CHANGELOG_OLD.md)
+
 ## License
 
 Copyright (c) 2026 Alexander Tartler
