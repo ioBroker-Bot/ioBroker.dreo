@@ -154,6 +154,10 @@ Dreo does not provide a public official API. This adapter uses behavior discover
 
 ## Changelog
 
+
+### **WORK IN PROGRESS**
+- (ioBroker-Bot) Adapter requires admin >= 7.8.23 now.
+
 ### 0.0.13
 
 - Switched polling and Dreo WebSocket timers to ioBroker-managed timer handling.

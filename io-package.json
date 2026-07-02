@@ -82,8 +82,14 @@
         "zh-cn": "Prepared adapter metadata for official ioBroker repository submission."
       }
     },
-    "authors": ["Alexander Tartler"],
-    "keywords": ["dreo", "heater", "cloud"],
+    "authors": [
+      "Alexander Tartler"
+    ],
+    "keywords": [
+      "dreo",
+      "heater",
+      "cloud"
+    ],
     "licenseInformation": {
       "type": "free",
       "license": "MIT"
@@ -99,7 +105,9 @@
     "adminUI": {
       "config": "json"
     },
-    "restartAdapters": ["vis"],
+    "restartAdapters": [
+      "vis"
+    ],
     "dependencies": [
       {
         "js-controller": ">=6.0.11"
@@ -107,7 +115,7 @@
     ],
     "globalDependencies": [
       {
-        "admin": ">=7.6.20"
+        "admin": ">=7.8.23"
       }
     ],
     "type": "climate-control",
@@ -115,8 +123,12 @@
     "tier": 3,
     "loglevel": "info"
   },
-  "encryptedNative": ["password"],
-  "protectedNative": ["password"],
+  "encryptedNative": [
+    "password"
+  ],
+  "protectedNative": [
+    "password"
+  ],
   "native": {
     "email": "",
     "password": "",
